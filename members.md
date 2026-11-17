@@ -8,7 +8,7 @@ permalink: /members/
 
 The following list is based on the voluntary submission in the [Individual membership form]({{ "join_us/" | relative_url}}){:target="_blank" rel="noopener"} and is updated several times a year. If you wish to be removed from the list, or revoke your membership, you can do so by contacting <a href = "mailto: communication@epigraphy.info">communication@epigraphy.info</a> at any time.
 
-*Latest update: 2026-11-11*
+*Latest update: 2026-11-17*
 
 * Gupta Akashi
 * Zahraa Al-Gburi, Mount Royal University 
@@ -20,6 +20,7 @@ The following list is based on the voluntary submission in the [Individual membe
 * Vyron Bafounis
 * Rachael Helen Banes, Österreichische Akademie der Wissenschaften (<a href="https://orcid.org/0000-0002-7771-3012" target="blank">ORCID ID</a>)
 * Anna Barbano, Università di Genova
+* Caterina Bardella, Università degli Studi di Milano (<a href="https://orcid.org/0009-0006-6263-5644" target="blank">ORCID ID</a>)
 * Gad Barnea, University of Haifa (<a href="https://orcid.org/0000-0001-5144-5761" target="blank">ORCID ID</a>)
 * Alice Bencivenni, Alma Mater Studiorum Università di Bologna (<a href="https://orcid.org/0000-0001-5778-8677" target="blank">ORCID ID</a>)
 * Rebecca Benefiel, Washington & Lee University (<a href="https://orcid.org/0000-0002-3312-1517" target="blank">ORCID ID</a>)
